@@ -1,0 +1,20 @@
+{
+  "name": "gitstory",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "openai": "^6.10.0",
+    "ora": "^9.0.0",
+    "simple-git": "^3.30.0"
+  }
+}
